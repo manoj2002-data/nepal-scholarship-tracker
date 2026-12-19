@@ -31,7 +31,7 @@ A Data Analytics project using Python, Pandas, and Streamlit to clean and analyz
 
 ## 🚀 Live Demo
 
-**👉 [Paste Your Streamlit Link Here After Deploy]**
+**👉 [https://nepal-scholarship-tracker-rrfo9ar7ucjmap3u485pps.streamlit.app/]**
 
 ## 🛠️ Tech Used
 
