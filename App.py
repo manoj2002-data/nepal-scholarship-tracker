@@ -12,7 +12,7 @@ st.write("This tracker shows which scholarships accept MOI instead of IELTS, and
 st.divider()
 
 # Load data
-df = pd.read_csv('scholarships.csv')
+df = pd.read_csv('Scholarships.csv')
 df.columns = df.columns.str.strip()
 for col in ['Needs_MOI','Needs_IELTS','Level','Country','Scholarship']:
     if col not in df.columns:
